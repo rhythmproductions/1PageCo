@@ -1,0 +1,24 @@
+{
+  "query": "SELECT id, userId, businessName, subdomain, planType FROM clients;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4ME7szeZVaLED8T.560dd5da04a7 --database T98Jw2DYyhHuo4b68tLM9c --execute SELECT id, userId, businessName, subdomain, planType FROM clients;",
+  "rows": [
+    {
+      "id": "1",
+      "userId": "30001",
+      "businessName": "plumbing stop",
+      "subdomain": "pstop",
+      "planType": "basic"
+    },
+    {
+      "id": "2",
+      "userId": "1",
+      "businessName": "Rhythm Productions",
+      "subdomain": "rp",
+      "planType": "basic"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tuserId\tbusinessName\tsubdomain\tplanType\n1\t30001\tplumbing stop\tpstop\tbasic\n2\t1\tRhythm Productions\trp\tbasic\n",
+  "stderr": "",
+  "execution_time_ms": 52
+}

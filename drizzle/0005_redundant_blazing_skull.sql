@@ -1,0 +1,1 @@
+ALTER TABLE `websites` ADD `backgroundColor` varchar(7);

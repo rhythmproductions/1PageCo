@@ -1,0 +1,22 @@
+{
+  "query": "SELECT id, clientId, businessName, status FROM websites;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4ME7szeZVaLED8T.560dd5da04a7 --database T98Jw2DYyhHuo4b68tLM9c --execute SELECT id, clientId, businessName, status FROM websites;",
+  "rows": [
+    {
+      "id": "1",
+      "clientId": "1",
+      "businessName": "plumbing stop",
+      "status": "published"
+    },
+    {
+      "id": "2",
+      "clientId": "2",
+      "businessName": "Rhythm Productions",
+      "status": "published"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tclientId\tbusinessName\tstatus\n1\t1\tplumbing stop\tpublished\n2\t2\tRhythm Productions\tpublished\n",
+  "stderr": "",
+  "execution_time_ms": 52
+}

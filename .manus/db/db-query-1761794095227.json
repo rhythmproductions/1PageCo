@@ -1,0 +1,37 @@
+{
+  "query": "SELECT * FROM contactSubmissions ORDER BY createdAt DESC LIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4ME7szeZVaLED8T.560dd5da04a7 --database T98Jw2DYyhHuo4b68tLM9c --execute SELECT * FROM contactSubmissions ORDER BY createdAt DESC LIMIT 5;",
+  "rows": [
+    {
+      "id": "3",
+      "websiteId": "2",
+      "name": "Test User",
+      "email": "test@example.com",
+      "phone": "",
+      "message": "This is a test message to verify the contact form works correctly.",
+      "createdAt": "2025-10-30 03:14:07"
+    },
+    {
+      "id": "2",
+      "websiteId": "2",
+      "name": "asdfsaf",
+      "email": "mbabott@gmail.com",
+      "phone": "",
+      "message": "sadfsadfasfdsadff",
+      "createdAt": "2025-10-30 03:07:15"
+    },
+    {
+      "id": "1",
+      "websiteId": "2",
+      "name": "asdfgsadf",
+      "email": "asdfsad@asdfsa.com",
+      "phone": "",
+      "message": "AZSDfasdf",
+      "createdAt": "2025-10-30 03:06:57"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\twebsiteId\tname\temail\tphone\tmessage\tcreatedAt\n3\t2\tTest User\ttest@example.com\t\tThis is a test message to verify the contact form works correctly.\t2025-10-30 03:14:07\n2\t2\tasdfsaf\tmbabott@gmail.com\t\tsadfsadfasfdsadff\t2025-10-30 03:07:15\n1\t2\tasdfgsadf\tasdfsad@asdfsa.com\t\tAZSDfasdf\t2025-10-30 03:06:57\n",
+  "stderr": "",
+  "execution_time_ms": 46
+}

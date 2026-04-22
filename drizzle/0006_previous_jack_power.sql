@@ -1,0 +1,1 @@
+ALTER TABLE `websites` ADD `fontFamily` varchar(100);

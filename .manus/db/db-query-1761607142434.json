@@ -1,0 +1,24 @@
+{
+  "query": "SELECT id, businessName, planType, billingCycle, status FROM clients;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4ME7szeZVaLED8T.560dd5da04a7 --database T98Jw2DYyhHuo4b68tLM9c --execute SELECT id, businessName, planType, billingCycle, status FROM clients;",
+  "rows": [
+    {
+      "id": "1",
+      "businessName": "plumbing stop",
+      "planType": "basic",
+      "billingCycle": "monthly",
+      "status": "pending"
+    },
+    {
+      "id": "2",
+      "businessName": "Rhythm Productions",
+      "planType": "basic",
+      "billingCycle": "monthly",
+      "status": "pending"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tbusinessName\tplanType\tbillingCycle\tstatus\n1\tplumbing stop\tbasic\tmonthly\tpending\n2\tRhythm Productions\tbasic\tmonthly\tpending\n",
+  "stderr": "",
+  "execution_time_ms": 76
+}

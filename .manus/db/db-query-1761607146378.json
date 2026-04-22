@@ -1,0 +1,9 @@
+{
+  "query": "UPDATE clients SET status = 'active' WHERE status = 'pending';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4ME7szeZVaLED8T.560dd5da04a7 --database T98Jw2DYyhHuo4b68tLM9c --execute UPDATE clients SET status = 'active' WHERE status = 'pending';",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 55
+}

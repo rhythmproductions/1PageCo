@@ -1,0 +1,9 @@
+{
+  "query": "INSERT INTO websites (clientId, businessName, tagline, businessDescription, email, phone, address, city, state, zip, country, templateId, primaryColor, secondaryColor, status, createdAt, updatedAt) \nSELECT \n  id as clientId,\n  businessName,\n  '' as tagline,\n  '' as businessDescription,\n  '' as email,\n  '' as phone,\n  '' as address,\n  '' as city,\n  '' as state,\n  '' as zip,\n  'USA' as country,\n  1 as templateId,\n  '#0ea5e9' as primaryColor,\n  '#0c4a6e' as secondaryColor,\n  'published' as status,\n  NOW() as createdAt,\n  NOW() as updatedAt\nFROM clients \nWHERE id NOT IN (SELECT clientId FROM websites);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4ME7szeZVaLED8T.560dd5da04a7 --database T98Jw2DYyhHuo4b68tLM9c --execute INSERT INTO websites (clientId, businessName, tagline, businessDescription, email, phone, address, city, state, zip, country, templateId, primaryColor, secondaryColor, status, createdAt, updatedAt) \nSELECT \n  id as clientId,\n  businessName,\n  '' as tagline,\n  '' as businessDescription,\n  '' as email,\n  '' as phone,\n  '' as address,\n  '' as city,\n  '' as state,\n  '' as zip,\n  'USA' as country,\n  1 as templateId,\n  '#0ea5e9' as primaryColor,\n  '#0c4a6e' as secondaryColor,\n  'published' as status,\n  NOW() as createdAt,\n  NOW() as updatedAt\nFROM clients \nWHERE id NOT IN (SELECT clientId FROM websites);",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 63
+}

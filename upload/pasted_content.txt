@@ -1,0 +1,315 @@
+I need to completely redesign my 1PageCo website. The business model 
+has changed from AI-instant website generation to a premium, 
+hand-crafted service. Please update the existing site with the 
+following changes:
+
+## NEW BUSINESS MODEL
+
+We are NO LONGER an AI-instant website generator. We are now a 
+premium, hand-crafted one-page website service where a real person 
+builds each site after a personal consultation.
+
+## NEW PRICING
+
+- Setup Fee: $297 (one-time)
+- Monthly: $29.97/month
+- Annual Option: $299/year (save ~$60)
+- Additional Pages: $195 per page (can be added at setup or later 
+as business grows)
+
+Remove all references to $14.99, $149/year, and $49 setup. Remove 
+the "17 Spots Left" / "First 100 businesses" scarcity for now.
+
+## HERO SECTION
+
+**Headline:** "Your Website. Your Control. Your Business Online - 
+Without the Hassle."
+
+**Subheadline:** "A professional one-page website, hand-crafted for 
+your business. No templates. No hostage situations. Just a real 
+website you own, built by a real person."
+
+**CTA Button:** "Book Your Free Consultation"
+
+**Below CTA:** "One 60-minute call. Live in 3-5 days. $297 setup + 
+$29.97/month."
+
+## PROCESS SECTION
+
+Change "Get Your Website Live in 3 Simple Steps":
+
+**Step 1: Free Strategy Call (60 minutes)**
+We talk about your business, your customers, and your goals. No 
+tech jargon - just a real conversation.
+
+**Step 2: We Build It For You (3-5 days)**
+A real person (not AI) hand-crafts your website with strategic 
+copy, professional design, and everything you need to convert 
+visitors into customers.
+
+**Step 3: You Own It Forever**
+Your domain, your logins, your website. We host it, maintain it, 
+and support it - but YOU own it. No hostages here.
+
+## NEW SECTION: "YOUR WEBSITE. YOUR CONTROL."
+
+**Headline:** "Most Agencies Hold Your Website Hostage. We Don't."
+
+**Body copy:**
+Ever tried to leave your web designer? Most agencies lock you into 
+their platforms, control your logins, and make leaving a nightmare. 
+
+Not us.
+
+With 1PageCo:
+✅ You own your domain name
+✅ You control your own logins  
+✅ You can leave anytime - no drama, no fees
+✅ We don't touch your site without permission
+✅ Your content is yours. Forever.
+
+This is how it should be.
+
+## NEW SECTION: "REAL COPY THAT ACTUALLY CONVERTS"
+
+**Headline:** "Strategic Copy + SEO. Not AI Fluff."
+
+**Body copy:**
+Most cheap websites are filled with generic AI-generated text that 
+sounds like every other website on the internet. It doesn't connect 
+with your customers. It doesn't rank on Google. It doesn't convert.
+
+We do it differently.
+
+Every 1PageCo website includes:
+✅ Strategic sales copy written using proven conversion frameworks 
+(AIDA, PAS, and more)
+✅ Real SEO optimization so you actually get found on Google
+✅ Copy that speaks directly to YOUR customers in YOUR voice
+✅ Messaging that turns visitors into paying customers
+✅ No empty AI-generated text that fills space but says nothing
+
+Your website should work FOR your business. Not just exist online.
+
+## NEW SECTION: "WHY ONE PAGE?" (Add before pricing)
+
+**Headline:** "Why Just One Page? Because That's All Most 
+Businesses Need."
+
+**Body copy:**
+You've probably been told you need a "real" website with an About 
+page, Services page, Blog, Portfolio, Contact page, Team page, 
+Testimonials page...
+
+That's overkill for most small businesses.
+
+**Here's the truth:** Your customers don't want to click through 
+15 pages. They want to know three things:
+1. What you do
+2. If they can trust you  
+3. How to contact you
+
+A well-crafted one-page website delivers all three instantly - no 
+navigation confusion, no lost visitors, no wasted time.
+
+**One-page websites are perfect for:**
+✅ Local service businesses (trades, contractors, salons)
+✅ Solo entrepreneurs and consultants
+✅ Side hustlers and hobby businesses
+✅ Farmers market vendors and craft makers
+✅ Home-based service providers
+✅ Anyone with a focused, single offer
+
+**Need more pages later?** No problem. We add additional pages 
+for just $195 each - whether at setup or later as your business 
+grows. Start simple, expand when you're ready.
+
+**When you might need more pages right away:**
+If you sell dozens of products online, run a blog, or need 
+detailed service pages for SEO - we'll talk about that on your 
+consultation call. We'd rather build you the right site than the 
+wrong one.
+
+## NEW SECTION: "WHAT YOU BRING TO THE TABLE"
+
+**Headline:** "A Quick Note on Content"
+
+**Body copy:**
+To build your website, we'll need a few things from you:
+
+✅ Your business information (hours, contact info, services)
+✅ Your logo (if you have one - we can work without it)
+✅ A few photos of your work, products, or business (3-5 is ideal)
+✅ Any existing branding materials (colors, fonts you love)
+
+**Don't have photos yet?** No problem. We can use professional 
+stock imagery or create custom AI-generated images to get you 
+launched. You can swap them out for real photos anytime - we'll 
+update your site for free.
+
+**Don't have a logo?** We can work with a text-based logo to 
+start. When you're ready for a custom logo, we can help with that 
+too.
+
+We make this as easy as possible. You don't need to be a designer 
+or marketer - you just need to know your business.
+
+## FEATURES SECTION UPDATES
+
+Keep the 4-card layout but update the cards:
+
+**Card 1: Hand-Crafted Quality**
+Every website is built by a real person who takes the time to 
+understand your business. No cookie-cutter templates. No AI-
+generated fluff.
+
+**Card 2: Strategic Copy + SEO**
+Real sales copy written with proven conversion frameworks. Real 
+SEO that helps you rank on Google. No empty AI text.
+
+**Card 3: Truly Affordable**
+Starting at just 99¢/day. Less than your morning coffee, with no 
+hidden fees or surprise charges.
+
+**Card 4: You're In Control**
+Update anytime, cancel anytime, or leave with your website 
+intact. No contracts, no hostage situations.
+
+## FRUSTRATIONS SECTION
+
+Keep "Tired of These Common Website Frustrations?" but update 
+the pain points:
+
+- Website builders that are "free" until you need basic features
+- Agencies charging $2,000-$5,000 for a simple one-page site
+- Complicated platforms that require hours of YouTube tutorials
+- Designers who hold your website hostage when you want to leave
+- Generic AI-generated copy that doesn't convert visitors
+- Hidden fees, contracts, and surprise charges
+- Spending 3-5 hours/month fighting with your own website
+
+## REMOVE TESTIMONIALS SECTION ENTIRELY
+
+Delete the entire "Join Hundreds of Happy Small Business Owners" 
+testimonial section including the three fake testimonials (Sarah 
+M., Mike T., Lisa K.). Do not replace it with anything.
+
+## PRICING SECTION REDESIGN
+
+Replace existing pricing cards with TWO new cards:
+
+**Card 1: MONTHLY**
+$29.97/month
++ $297 one-time setup fee
+- One 60-minute strategy call
+- Hand-crafted one-page website
+- Strategic sales copy (AIDA/PAS frameworks)
+- Real SEO optimization
+- Mobile-optimized design
+- Hosting & SSL certificate
+- Monthly updates included
+- You own your domain & logins
+- Cancel anytime
+- Additional pages: $195 each
+CTA: "Book Free Consultation"
+
+**Card 2: ANNUAL (BEST VALUE)**
+$299/year (save $60)
++ $297 one-time setup fee  
+- Everything in Monthly, plus:
+- 2 months free
+- Priority support
+- Annual strategy check-in
+- Additional pages: $195 each
+CTA: "Book Free Consultation"
+
+Remove the "17 Spots Left" urgency banner.
+
+## FAQ UPDATES
+
+**Q: How long does it take to build my website?**
+A: After our 60-minute strategy call, we typically have your 
+website live within 3-5 business days.
+
+**Q: Who owns my website?**
+A: You do. Your domain, your logins, your content. We just host 
+and maintain it for you. If you ever want to leave, you can take 
+everything with you.
+
+**Q: Can I update my website myself?**
+A: You can request unlimited updates from us (included in your 
+monthly fee), OR we can give you access to edit it yourself - 
+your choice.
+
+**Q: Do you use AI to write my website content?**
+A: No. Every word of copy is written strategically using proven 
+conversion frameworks like AIDA and PAS. We write copy that 
+actually connects with your audience and drives action - not 
+generic AI fluff that fills space.
+
+**Q: Do you do SEO?**
+A: Yes, real SEO is included in every website. Proper meta tags, 
+schema markup, optimized headings, and copy written with search 
+intent in mind. Your website will be built to rank.
+
+**Q: Can a one-page website rank on Google?**
+A: Yes, for local searches and focused keywords. We optimize your 
+page for your primary services and location (e.g., "plumber in 
+Vernon BC"). For most local small businesses, this is exactly 
+what you need.
+
+**Q: What if I need more than one page?**
+A: We can add additional pages for $195 each - either at setup or 
+later as your business grows. Most small businesses do great with 
+just one well-crafted page, but we're happy to expand your site 
+whenever you're ready.
+
+**Q: What do I need to provide?**
+A: Your business info, a few photos (3-5 ideal), and your logo if 
+you have one. Don't have photos yet? We can use professional 
+stock imagery or custom AI-generated images to launch, then swap 
+them out when you're ready - at no extra charge.
+
+**Q: What if I don't like my website?**
+A: We offer a 14-day money-back guarantee. If you're not happy, 
+we refund you in full.
+
+**Q: Do you use templates?**
+A: No. Every website is hand-crafted based on your business, your 
+brand, and your goals. No cookie-cutter designs.
+
+**Q: What's included in the setup fee?**
+A: The $297 setup covers your 60-minute strategy call, custom 
+design, strategic sales copywriting, SEO optimization, initial 
+imagery, mobile optimization, and launch. Everything you need to 
+go live.
+
+Remove "Do I need my own domain name?" FAQ about subdomains.
+
+## FINAL CTA SECTION
+
+**Headline:** "Ready for a Website You Actually Own?"
+
+**Body:** "Let's hop on a free 15-minute call. No pressure, no 
+sales pitch - just a real conversation about what your business 
+needs."
+
+**CTA Button:** "Book Your Free Call"
+
+Below button: "No credit card required • Cancel anytime • 14-day 
+money-back guarantee"
+
+Remove "Join hundreds of small businesses" references.
+
+## OVERALL TONE CHANGES
+
+Shift tone from "AI-powered, instant, automated" to "Hand-crafted, 
+personal, human, strategic."
+
+New positioning: PREMIUM SIMPLICITY - we're not the cheapest DIY 
+option, we're the hassle-free "done for you" option that respects 
+your ownership, uses real strategic copywriting and SEO, and 
+doesn't waste your time.
+
+Keep existing color scheme (teal/green) and overall visual design 
+- just update the copy and structure per above.

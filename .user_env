@@ -1,0 +1,7 @@
+# connectors_GH_TOKEN
+export GH_TOKEN="ghu_4TUkf0HGYM448FbLl0C9t7yLyQMZYQ4RPcfv"
+
+# connectors_GOOGLE_DRIVE_TOKEN
+export GOOGLE_WORKSPACE_CLI_TOKEN=""
+export GOOGLE_DRIVE_TOKEN=""
+

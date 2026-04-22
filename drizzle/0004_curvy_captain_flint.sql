@@ -1,0 +1,1 @@
+ALTER TABLE `websiteAnalytics` ADD `ctaClicks` int DEFAULT 0;

@@ -1,0 +1,76 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1761589048981,
+      "tag": "0000_magical_barracuda",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1761589126851,
+      "tag": "0001_confused_starfox",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1761595646276,
+      "tag": "0002_yellow_annihilus",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1761600308174,
+      "tag": "0003_lazy_lifeguard",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1761604547625,
+      "tag": "0004_curvy_captain_flint",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1761606323212,
+      "tag": "0005_redundant_blazing_skull",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1761606912311,
+      "tag": "0006_previous_jack_power",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "5",
+      "when": 1761607973156,
+      "tag": "0007_remarkable_songbird",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "5",
+      "when": 1761684156579,
+      "tag": "0008_great_morbius",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "5",
+      "when": 1761703757210,
+      "tag": "0009_shocking_dust",
+      "breakpoints": true
+    }
+  ]
+}
